@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: secret-santa
+  datasource:
+    url: jdbc:postgresql://localhost:5432/santa_db
+    username: root
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
